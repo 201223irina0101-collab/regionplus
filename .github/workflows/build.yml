@@ -11,12 +11,16 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Unzip and build
+      - name: Build
         run: |
-          unzip -o RegionPlus.zip
-          cd RegionPlus
-          mvn -B package
+          rm -rf RegionPlus AuctionPlus
+          for f in RegionPlus-2*.zip; do unzip -o "$f"; done
+          unzip -o AuctionPlus.zip
+          (cd RegionPlus && mvn -B package)
+          (cd AuctionPlus && mvn -B package)
       - uses: actions/upload-artifact@v4
         with:
-          name: RegionPlus
-          path: RegionPlus/target/RegionPlus-1.0.0.jar
+          name: plugins
+          path: |
+            RegionPlus/target/RegionPlus-1.0.0.jar
+            AuctionPlus/target/AuctionPlus-1.0.0.jar
