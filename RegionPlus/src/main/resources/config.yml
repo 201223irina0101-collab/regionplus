@@ -1,0 +1,11 @@
+# Максимум приватов на игрока (у админов без лимита)
+max-regions: 5
+
+# Блок: радиус привата. Радиус 5 = область 11x11 на всю высоту.
+# Выдача: /rg give <игрок> <БЛОК>
+blocks:
+  COAL_BLOCK: 5
+  IRON_BLOCK: 10
+  GOLD_BLOCK: 15
+  DIAMOND_BLOCK: 25
+  EMERALD_BLOCK: 50

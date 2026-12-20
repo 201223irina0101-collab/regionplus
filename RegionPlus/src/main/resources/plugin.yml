@@ -1,0 +1,14 @@
+name: RegionPlus
+version: 1.0.0
+main: ru.regions.RegionPlus
+api-version: '1.20'
+description: Приваты по блоку, как на больших серверах
+commands:
+  rg:
+    description: Управление приватами
+    aliases: [region, privat]
+permissions:
+  regions.admin:
+    default: op
+  regions.bypass:
+    default: op
