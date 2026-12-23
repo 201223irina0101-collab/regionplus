@@ -1,0 +1,140 @@
+name: DragonDonate
+version: 2.0
+main: ru.dragon.DragonDonate
+api-version: '1.20'
+loadbefore: [Essentials]
+softdepend: [LuckPerms]
+commands:
+  grant:
+    description: Выдать донат
+    usage: /grant <игрок> <ранг>
+  quest:
+    description: Управление квестами (админ)
+    permission: dragon.quest.admin
+  quests:
+    description: Список квестов
+  rg:
+    description: Приваты
+    aliases: [region]
+  rgg:
+    description: Выдать лопату привата
+  pvpwand:
+    description: Палка PvP-зон
+    permission: dragon.admin
+  pvpzone:
+    description: Зоны без PvP
+    permission: dragon.admin
+  ah:
+    description: Аукцион
+    aliases: [auction]
+  kit:
+    description: Киты рангов
+    aliases: [kits]
+  trade:
+    description: Обмен
+  casino:
+    description: Казино
+  bet:
+    description: Ставка в казино
+  killer:
+    description: Заказ на игрока
+  balance:
+    aliases: [bal, money]
+  pay:
+    description: Перевод денег
+  baltop:
+    description: Топ баланса
+  eco:
+    description: Управление деньгами
+    permission: dragon.admin
+  sell:
+    description: Скупщик
+  setprice:
+    description: Цена скупщика
+    permission: dragon.admin
+  prices:
+    description: Цены скупщика
+  warp:
+    description: Варп
+  warps:
+    description: Список варпов
+  setwarp:
+    description: Поставить варп (IMPERATOR+)
+  delwarp:
+    description: Удалить варп
+    permission: dragon.admin
+  spawn:
+    description: На спавн
+  setspawn:
+    description: Поставить спавн (админ)
+    permission: dragon.admin
+  tpa:
+    description: Запрос телепорта
+  tpaccept:
+    description: Принять телепорт
+  tpdeny:
+    description: Отклонить телепорт
+  vanish:
+    aliases: [v]
+    permission: dragon.admin
+  gm:
+    description: Режим игры
+    permission: dragon.admin
+  invsee:
+    description: Инвентарь игрока
+    permission: dragon.admin
+  bc:
+    description: Объявление
+    permission: dragon.admin
+  setnpc:
+    description: Создать NPC
+    aliases: [setnps]
+    permission: dragon.admin
+  delnpc:
+    description: Удалить ближайшего NPC
+    permission: dragon.admin
+  gologram:
+    description: Голограмма
+    aliases: [hologram]
+    permission: dragon.admin  fly:
+    description: Полёт (DRAGON)
+  feed:
+    description: Восполнить голод (TITAN+)
+  heal:
+    description: Пополнить здоровье (MAGISTER+)
+  near:
+    description: Игроки рядом (Killer+)
+  time:
+    description: Время (Killer+)
+  nick:
+    description: Сменить ник (MAGISTER+)
+  tptoggle:
+    description: Отключить телепортации (MAGISTER+)
+  ignore:
+    description: Игнорировать игрока (Knight+)
+  clear:
+    description: Очистить инвентарь (Knight+)
+  lightning:
+    description: Молния (IMPERATOR+)
+  sethome:
+    description: Поставить дом
+  home:
+    description: Домой
+  delhome:
+    description: Удалить дом
+  homes:
+    description: Список домов
+  rank:
+    description: Ваш ранг и лимиты
+  repair:
+    description: Починка (Killer+, all - MAGISTER+)
+    aliases: [fix]
+permissions:
+  dragon.admin:
+    default: op
+  dragon.grant:
+    default: op
+  dragon.quest.admin:
+    default: op
+  dragon.warp.set:
+    default: op

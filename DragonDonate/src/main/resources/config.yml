@@ -1,0 +1,41 @@
+# Стартовый баланс нового игрока
+start-balance: 1000
+# Минимальная сумма заказа /killer
+killer-min: 100
+# Запретить строить/ломать в PvP-зонах (спавн) не-админам
+zones-protect-build: true
+# Радиус команды /near (блоков)
+near-radius: 200
+# Кулдаун китов рангов (секунды), 86400 = сутки. У админов кулдауна нет
+kit-cooldown-seconds: 86400
+# Ранг, показываемый в подсказке про пропуск квеста (пропуск доступен с MAGISTER)
+quest-skip-rank: MAGISTER
+
+# Ранги. Выдаются командой /grant <ник> <ранг>.
+#  prefix        - префикс в чате и табе
+#  max-area      - макс. площадь ОДНОГО привата (блоков)
+#  regions       - сколько приватов можно иметь
+#  auction-slots - слотов на аукционе
+#  homes         - домов для /sethome
+ranks:
+  player:    {prefix: "",               max-area: 30000,  regions: 1,   auction-slots: 3,  homes: 1}
+  villager:  {prefix: "&7[Villager] ",  max-area: 30000,  regions: 2,   auction-slots: 5,  homes: 1}
+  titan:     {prefix: "&b[TITAN] ",     max-area: 60000,  regions: 4,   auction-slots: 7,  homes: 2}
+  knight:    {prefix: "&9[Knight] ",    max-area: 100000, regions: 8,   auction-slots: 9,  homes: 6}
+  killer:    {prefix: "&c[Killer] ",    max-area: 150000, regions: 16,  auction-slots: 14, homes: 12}
+  magister:  {prefix: "&5[MAGISTER] ",  max-area: 250000, regions: 48,  auction-slots: 22, homes: 32}
+  imperator: {prefix: "&6[IMPERATOR] ", max-area: 400000, regions: 60,  auction-slots: 36, homes: 48}
+  dragon:    {prefix: "&4[DRAGON] ",    max-area: 800000, regions: 120, auction-slots: 80, homes: 100}
+
+# Скупщик: цена за 1 штуку (/setprice меняет)
+prices:
+  COBBLESTONE: 1
+  STONE: 2
+  OAK_LOG: 3
+  WHEAT: 3
+  COAL: 5
+  IRON_INGOT: 20
+  GOLD_INGOT: 40
+  EMERALD: 150
+  DIAMOND: 200
+  NETHERITE_INGOT: 2000
